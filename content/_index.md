@@ -1,6 +1,6 @@
 ---
 title: "Internship Report"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 ---
@@ -8,6 +8,7 @@ chapter: false
 # Internship Report
 
 ### Student Information:
+
 &emsp; **Full Name:** Nguyen Ngoc Tan
 
 &emsp; **Phone Number:** 0975777007 
@@ -18,11 +19,13 @@ chapter: false
 
 &emsp; **Major:** Artificial Intelligence
 
+&emsp; **Student ID:** SE193706
+
 &emsp; **Class:** AITeamFPT
 
-&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+&emsp; **Internship Company:** Amazon Web Services Vietnam Company Limited
 
-&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Internship Position:** First Cloud AI Journey (FCAJ) Intern
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
