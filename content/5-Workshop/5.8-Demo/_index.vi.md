@@ -8,10 +8,10 @@ pre: " <b> 5.8. </b> "
 
 **Sản phẩm đang chạy (production):** <https://d2tm9q0ah83pvf.cloudfront.net/>
 
-**Video demo (2 phút):** <https://pham-nhut-an.github.io/fcj-workshop/videos/imageguard-demo.mp4>
+**Video demo (2 phút):** <https://kevintan1511.github.io/fcj-workshop-template/videos/imageguard-demo.mp4>
 
 <video controls preload="metadata" width="100%" style="max-width:960px;border-radius:8px">
-  <source src="https://pham-nhut-an.github.io/fcj-workshop/videos/imageguard-demo.mp4" type="video/mp4">
+  <source src="https://kevintan1511.github.io/fcj-workshop-template/videos/imageguard-demo.mp4" type="video/mp4">
   Trình duyệt không phát được video, hãy mở link ở trên.
 </video>
 

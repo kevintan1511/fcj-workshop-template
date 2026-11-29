@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 5.4. </b> "
 ---
 
-Mã nguồn đầy đủ: [static/code/imageguard](https://github.com/Pham-Nhut-An/fcj-workshop/tree/main/static/code/imageguard). Thay `<ACCOUNT_ID>` bằng Account ID của bạn (12 số liền).
+Mã nguồn đầy đủ: [static/code/imageguard](https://github.com/kevintan1511/fcj-workshop-template/tree/main/static/code/imageguard). Thay `<ACCOUNT_ID>` bằng Account ID của bạn (12 số liền).
 
 ## Step 1 – Tài nguyên nền tảng
 
@@ -206,7 +206,7 @@ Nội dung message trong DLQ xem ở [mục 5.5](../5.5-testing/).
 
 ## Step 3 – Cognito, API Gateway, web tĩnh
 
-Step 3 có thể làm trên Console theo thứ tự bên dưới, hoặc chạy script [`setup.sh`](https://github.com/Pham-Nhut-An/fcj-workshop/tree/main/static/code/imageguard/scripts/setup.sh) trong **CloudShell** để tạo toàn bộ bằng AWS CLI (khoảng 3 phút).
+Step 3 có thể làm trên Console theo thứ tự bên dưới, hoặc chạy script [`setup.sh`](https://github.com/kevintan1511/fcj-workshop-template/tree/main/static/code/imageguard/scripts/setup.sh) trong **CloudShell** để tạo toàn bộ bằng AWS CLI (khoảng 3 phút).
 
 ![Hình 3.1 – Kết quả chạy setup.sh trong CloudShell](../../../images/5-workshop/23-0-cloudshell-setup-output.jpg)
 *Hình 3.1 – Kết quả chạy setup.sh trong CloudShell*
@@ -265,7 +265,7 @@ User pool `imageguard-users`, đăng nhập bằng **email**, cho tự đăng k�
 
 ## Step 4 – Giám sát
 
-Chạy [`step4.sh`](https://github.com/Pham-Nhut-An/fcj-workshop/tree/main/static/code/imageguard/scripts/step4.sh) trong CloudShell, hoặc tạo trên Console:
+Chạy [`step4.sh`](https://github.com/kevintan1511/fcj-workshop-template/tree/main/static/code/imageguard/scripts/step4.sh) trong CloudShell, hoặc tạo trên Console:
 
 | Alarm | Metric | Ngưỡng (5 phút) |
 |---|---|---|

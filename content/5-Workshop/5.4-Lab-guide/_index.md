@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 5.4. </b> "
 ---
 
-Full source code: [static/code/imageguard](https://github.com/Pham-Nhut-An/fcj-workshop/tree/main/static/code/imageguard). Replace `<ACCOUNT_ID>` with your Account ID (12 digits, no dashes).
+Full source code: [static/code/imageguard](https://github.com/kevintan1511/fcj-workshop-template/tree/main/static/code/imageguard). Replace `<ACCOUNT_ID>` with your Account ID (12 digits, no dashes).
 
 ## Step 1 – Foundation resources
 
@@ -206,7 +206,7 @@ The DLQ message body is shown in [section 5.5](../5.5-testing/).
 
 ## Step 3 – Cognito, API Gateway, static website
 
-Step 3 can be done in the Console in the order below, or by running [`setup.sh`](https://github.com/Pham-Nhut-An/fcj-workshop/tree/main/static/code/imageguard/scripts/setup.sh) in **CloudShell**, which creates everything with the AWS CLI (about 3 minutes).
+Step 3 can be done in the Console in the order below, or by running [`setup.sh`](https://github.com/kevintan1511/fcj-workshop-template/tree/main/static/code/imageguard/scripts/setup.sh) in **CloudShell**, which creates everything with the AWS CLI (about 3 minutes).
 
 ![Figure 3.1 – Output of setup.sh in CloudShell](../../images/5-workshop/23-0-cloudshell-setup-output.jpg)
 *Figure 3.1 – Output of setup.sh in CloudShell*
@@ -265,7 +265,7 @@ User pool `imageguard-users`, **email** sign-in, self sign-up enabled. App clien
 
 ## Step 4 – Monitoring
 
-Run [`step4.sh`](https://github.com/Pham-Nhut-An/fcj-workshop/tree/main/static/code/imageguard/scripts/step4.sh) in CloudShell, or create these in the Console:
+Run [`step4.sh`](https://github.com/kevintan1511/fcj-workshop-template/tree/main/static/code/imageguard/scripts/step4.sh) in CloudShell, or create these in the Console:
 
 | Alarm | Metric | Threshold (5 minutes) |
 |---|---|---|
