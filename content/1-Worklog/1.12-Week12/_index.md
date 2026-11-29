@@ -1,56 +1,43 @@
 ---
 title: "Week 12 Worklog"
-date: 2024-01-01
+date: 2026-09-14
 weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-{{% notice info %}}
-**Planned Week** — Tasks and achievements for Week 12 are scheduled and planned.
-{{% /notice %}}
-
 ### Week 12 Objectives:
 
-* Enable threat detection with GuardDuty and manage secrets with Secrets Manager
-* Manage data lake permissions with Lake Formation
-* Build dashboards in Amazon QuickSight
-* Query datasets with Athena
-* Train and deploy a model on SageMaker
-* Finish the FCAJ lessons and submit the final report
+* Submit the Workshop on the FCAJ Portal on time (30/11/2026).
+* Collaborate with the team lead to prepare team submission files (`summary.md` and `architecture.xml`).
+* Finalize all individual report sections: 12-week Worklog, Self-Evaluation, and Sharing & Feedback.
+* Prepare the AWS resource cleanup checklist following section 5.7 after grading.
 
-### Tasks to be carried out this week:
+### Tasks carried out this week:
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 2 | - Enable GuardDuty<br>- Store credentials and API keys in Secrets Manager<br>- Read secrets in Lambda and test rotation | 30/11/2026 | 30/11/2026 | <https://000098.awsfcaj.com/><br><https://000096.awsfcaj.com/> |
-| 3 | - Register the S3 data lake in Lake Formation<br>- Set table permissions and access rules<br>- Query cataloged tables in Athena | 01/12/2026 | 01/12/2026 | <https://000070.awsfcaj.com/> |
-| 4 | - Connect QuickSight to Athena<br>- Build dashboards with charts and KPIs<br>- Share the dashboard for team review | 02/12/2026 | 02/12/2026 | <https://000073.awsfcaj.com/> |
-| 5 | - Write Athena SQL to analyze dataset trends<br>- Learn cost tips such as partitioning and file formats<br>- Save query results for reporting | 03/12/2026 | 03/12/2026 | <https://000106.awsfcaj.com/> |
-| 6 | - Launch a SageMaker Studio notebook<br>- Train a simple model on a sample dataset<br>- Deploy it to a real-time endpoint and test predictions | 04/12/2026 | 04/12/2026 | <https://000200.awsfcaj.com/><br><https://www.youtube.com/@AWSStudyGroup> |
+| Mon | - Audited all personal report website links and submitted the workshop URL on the FCAJ Portal before the deadline<br>- Coordinated with Team Lead An to review the team project summary `summary.md` and draw.io architecture `architecture.xml` prior to team submission | 30/11/2026 | 30/11/2026 | <https://hcm-rules.awsfcaj.com/instructions/fcaj-submission> |
+| Tue | - Reviewed all 12 criteria in the Self-Evaluation section, evaluating objectively and humbly according to OJT standards<br>- Ensured individual contributions in AI engineering and the ImageGuard system were clearly articulated | 01/12/2026 | 01/12/2026 | <https://hcm-rules.awsfcaj.com/instructions/workshop> |
+| Wed | - Completed the Sharing and Feedback section: acknowledged dedicated support from mentors (Mr. Lu Hoan Thien, Mr. Nguyen Gia Hung) and the AWS FCAJ organizers<br>- Contributed suggestions for curriculum and lab guide improvements for future cohorts | 02/12/2026 | 02/12/2026 | - |
+| Thu | - Monitored grading status and review feedback from mentors; remained ready to address any requested revisions<br>- Monitored CloudWatch Metrics and Cost Explorer to ensure zero unexpected cost overruns | 03/12/2026 | 03/12/2026 | <https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html> |
+| Fri | - Cataloged and prepared the AWS teardown procedure per section 5.7 (disable CloudFront, delete S3 buckets, remove DynamoDB tables, delete Lambdas and IAM roles) to execute once the internship concludes (14/12/2026) | 04/12/2026 | 04/12/2026 | <https://docs.aws.amazon.com/> |
 
-### Week 12 Expected Achievements (planned):
+### Week 12 Achievements:
 
-* Enable GuardDuty and manage secrets
-* Configure data lake permissions with Lake Formation
-* Build QuickSight dashboards
-* Query data with Athena
-* Train and deploy a model on SageMaker
-* Submit the final internship report
+* Submitted the Workshop on time by the 30/11/2026 deadline in full compliance with FCAJ regulations.
+* 100% completed individual OJT internship report sections (Personal Info, 12-week Worklog, Proposal, Blogs, Events, Workshop, Self-Evaluation, Feedback).
+* ImageGuard system operational and verified, ready for evaluation.
+* Mastered cloud resource lifecycle governance to eliminate lingering post-internship charges.
 
-### AWS services to be used:
+### AWS Services Used:
 
-* Amazon GuardDuty
-* AWS Secrets Manager
-* AWS Lake Formation
-* Amazon QuickSight
-* Amazon Athena
-* Amazon SageMaker
+* AWS CloudWatch
+* AWS Cost Explorer
+* GitHub Pages
 
-### Skills to be gained:
+### Skills Acquired:
 
-* Security monitoring and secrets management
-* Data lake governance
-* BI reporting and visualization
-* Serverless SQL querying
-* Machine learning basics on SageMaker
+* Enterprise-standard technical OJT report delivery
+* Cloud resource lifecycle governance
+* Team collaboration and project hand-off coordination

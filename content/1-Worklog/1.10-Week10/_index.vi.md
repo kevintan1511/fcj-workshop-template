@@ -1,52 +1,49 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
+date: 2026-09-14
 weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-{{% notice info %}}
-**Tuần kế hoạch** — Các công việc và kết quả trong Tuần 10 là kế hoạch dự kiến.
-{{% /notice %}}
-
 ### Mục tiêu Tuần 10:
 
-* Learn Kubernetes basics and create an Amazon EKS cluster
-* Build CI/CD pipelines with CodePipeline
-* Run serverless containers on AWS Fargate
-* Deploy image updates to EKS from GitHub
-* Connect a serverless frontend to API Gateway and Lambda
+* Thiết kế và lập trình hàm Lambda `process_image` tích hợp Amazon Rekognition (kiểm duyệt nội dung và nhận diện nhãn vật thể).
+* Cấu hình luồng sự kiện S3 ObjectCreated kích hoạt Lambda bất đồng bộ và cơ chế bắt lỗi Dead-Letter Queue (SQS).
+* Phối hợp cùng nhóm trưởng An tích hợp bảng DynamoDB lưu trữ metadata, nhãn và trạng thái kiểm duyệt (`APPROVED`, `REJECTED`).
+* Viết phần hướng dẫn kỹ thuật mục 5-Workshop liên quan đến dịch vụ AI và Lambda.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --------- | ------------ | --------------- | ------------------- |
-| 2 | - Learn Kubernetes concepts on EKS<br>- Create a cluster with eksctl<br>- Deploy a sample Nginx pod and service with kubectl | 16/11/2026 | 16/11/2026 | <https://000126.awsfcaj.com/> |
-| 3 | - Create a CodePipeline with a GitHub source<br>- Add a CodeBuild step for tests and artifacts<br>- Test the build on commit | 17/11/2026 | 17/11/2026 | <https://000017.awsfcaj.com/> |
-| 4 | - Compare ECS EC2 launch type and Fargate<br>- Create a Fargate task definition<br>- Run a container without managing hosts | 18/11/2026 | 18/11/2026 | <https://000067.awsfcaj.com/> |
-| 5 | - Build a CI/CD workflow to update the image on EKS<br>- Connect GitHub to deploy updated pods<br>- Verify zero-downtime rolling replacement | 19/11/2026 | 19/11/2026 | <https://000062.awsfcaj.com/> |
-| 6 | - Build an HTML/JS frontend on S3<br>- Create a REST API in API Gateway that triggers Lambda<br>- Connect frontend requests to the API<br>- Watch FCAJ YouTube lessons 236-260 | 20/11/2026 | 20/11/2026 | <https://000079.awsfcaj.com/><br><https://www.youtube.com/@AWSStudyGroup> |
+| 2 | - Nghiên cứu tài liệu Amazon Rekognition SDK (boto3: `detect_moderation_labels` và `detect_labels`)<br>- Thử nghiệm gọi API kiểm duyệt và gắn nhãn bằng Python trong AWS CloudShell | 16/11/2026 | 16/11/2026 | <https://docs.aws.amazon.com/rekognition/> |
+| 3 | - Thiết kế cấu trúc dữ liệu lưu trong DynamoDB (`imageId`, `userId`, `s3Key`, `status`, `labels`, `moderationLabels`, `createdAt`)<br>- Lập trình hàm Lambda `process_image` với Python 3.12 (kiến trúc arm64/Graviton) | 17/11/2026 | 17/11/2026 | <https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/rekognition.html> |
+| 4 | - Cấu hình trigger S3 Event `s3:ObjectCreated:*` lọc theo tiền tố `uploads/`<br>- Cấu hình IAM Role cho Lambda tuân thủ Least Privilege (chỉ cấp quyền Rekognition, quyền ghi đúng bảng DynamoDB và quyền publish SNS) | 18/11/2026 | 18/11/2026 | <https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html> |
+| 5 | - Thiết lập SQS Dead-Letter Queue (DLQ) cho Lambda bất đồng bộ khi gặp sự cố (retry 2 lần)<br>- Kiểm thử upload các ảnh đầu tiên qua AWS Console và verify kết quả phân loại trong DynamoDB | 19/11/2026 | 19/11/2026 | <https://docs.aws.amazon.com/lambda/latest/dg/invocation-async.html> |
+| 6 | - Phối hợp tích hợp API Gateway và Cognito cùng nhóm<br>- Phát hiện và sửa lỗi logic: đảm bảo Lambda cập nhật trạng thái DynamoDB trước khi kích hoạt thông báo SNS | 20/11/2026 | 20/11/2026 | <https://docs.aws.amazon.com/sns/latest/dg/welcome.html> |
+| 7 | - Biên soạn tài liệu kỹ thuật song ngữ cho mục 5-Workshop (các bước cấu hình Lambda, giải thích luồng kiến trúc Event-Driven)<br>- Đồng bộ mã nguồn hàm Lambda lên kho lưu trữ của nhóm | 21/11/2026 | 21/11/2026 | <https://docs.aws.amazon.com/wellarchitected/> |
 
-### Dự kiến kết quả đạt được Tuần 10 (kế hoạch):
+### Kết quả đạt được Tuần 10:
 
-* Create an EKS cluster and deploy a sample workload
-* Automate builds and tests with CodePipeline
-* Run serverless containers on Fargate
-* Set up deployment from GitHub to EKS
-* Connect a frontend to API Gateway and Lambda
+* Hoàn thành mã nguồn hàm Lambda xử lý ảnh trung tâm `process_image` chạy ổn định trên AWS.
+* Luồng xử lý AI tự động hoàn tất trong ~2-3 giây: ảnh bia hợp lệ được gắn nhãn (Alcohol, Beer...), ảnh súng vi phạm bị chặn và gửi email cảnh báo SNS đến quản trị viên.
+* Xử lý triệt để lỗi logic gửi email cảnh báo trước khi ghi DB và tối ưu cấu hình Lambda (256 MB, timeout 30s).
+* Hoàn thành bản thảo ban đầu các bước hướng dẫn kỹ thuật mục 5-Workshop.
 
-### Các dịch vụ AWS dự kiến sử dụng:
+### Các dịch vụ AWS đã sử dụng:
 
-* Amazon EKS
-* AWS CodePipeline and CodeBuild
-* AWS Fargate
-* Amazon API Gateway
+* Amazon Rekognition
+* AWS Lambda
 * Amazon S3
+* Amazon DynamoDB
+* Amazon SQS (Dead-Letter Queue)
+* Amazon SNS
+* AWS IAM
 
-### Kỹ năng dự kiến đạt được:
+### Kỹ năng đạt được:
 
-* Kubernetes fundamentals on EKS
-* Continuous integration pipelines
-* Serverless container execution
-* Frontend-to-API serverless integration
+* Lập trình xử lý thị giác máy tính với Boto3 SDK
+* Xây dựng kiến trúc phi máy chủ hướng sự kiện (Event-Driven Serverless)
+* Quản trị lỗi và tính chịu lỗi trong xử lý bất đồng bộ bằng SQS DLQ
+* Thiết lập chính sách bảo mật phân quyền đặc quyền tối thiểu (IAM Least Privilege)

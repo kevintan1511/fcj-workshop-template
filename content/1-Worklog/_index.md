@@ -1,6 +1,6 @@
 ---
 title: "Worklog"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -19,6 +19,6 @@ During the 3-month internship (14/09/2026 – 14/12/2026) at Amazon Web Services
 - **Week 7:** [Amazon FSx, S3 Data Lake, DynamoDB & Cost Optimization](1.7-week7/)
 - **Week 8:** [Cost and Usage Reports (CUR), Glue, Athena & Microservices Architecture](1.8-week8/)
 - **Week 9:** [SNS & SQS Messaging, Amazon Cognito Auth & Step Functions AI Workflow](1.9-week9/)
-- **Week 10:** [Kubernetes on Amazon EKS, AWS Fargate & CI/CD (Planned)](1.10-week10/)
-- **Week 11:** [Serverless Document Management System, WebSockets & Elastic Beanstalk (Planned)](1.11-week11/)
-- **Week 12:** [Amazon GuardDuty, Secrets Manager, Lake Formation, QuickSight & SageMaker (Planned)](1.12-week12/)
+- **Week 10:** [Deploy ImageGuard AI Pipeline & Image Processing Lambda](1.10-week10/)
+- **Week 11:** [Automated Testing, False Positive Analysis & Workshop Documentation](1.11-week11/)
+- **Week 12:** [FCAJ Workshop Submission, OJT Report Finalization & Internship Wrap-up](1.12-week12/)

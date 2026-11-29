@@ -1,56 +1,43 @@
 ---
 title: "Worklog Tuần 12"
-date: 2024-01-01
+date: 2026-09-14
 weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-{{% notice info %}}
-**Tuần kế hoạch** — Các công việc và kết quả trong Tuần 12 là kế hoạch dự kiến.
-{{% /notice %}}
-
 ### Mục tiêu Tuần 12:
 
-* Enable threat detection with GuardDuty and manage secrets with Secrets Manager
-* Manage data lake permissions with Lake Formation
-* Build dashboards in Amazon QuickSight
-* Query datasets with Athena
-* Train and deploy a model on SageMaker
-* Finish the FCAJ lessons and submit the final report
+* Nộp bài Workshop trên FCAJ Portal đúng thời hạn (30/11/2026).
+* Phối hợp cùng nhóm trưởng chuẩn bị bộ hồ sơ nộp bài nhóm (`summary.md` và `architecture.xml`).
+* Hoàn thiện các mục báo cáo cá nhân: Worklog 12 tuần, Tự đánh giá (Self-Evaluation), Chia sẻ & Góp ý (Feedback).
+* Lập kế hoạch dọn dẹp tài nguyên AWS theo mục 5.7 sau khi kết thúc đánh giá.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --------- | ------------ | --------------- | ------------------- |
-| 2 | - Enable GuardDuty<br>- Store credentials and API keys in Secrets Manager<br>- Read secrets in Lambda and test rotation | 30/11/2026 | 30/11/2026 | <https://000098.awsfcaj.com/><br><https://000096.awsfcaj.com/> |
-| 3 | - Register the S3 data lake in Lake Formation<br>- Set table permissions and access rules<br>- Query cataloged tables in Athena | 01/12/2026 | 01/12/2026 | <https://000070.awsfcaj.com/> |
-| 4 | - Connect QuickSight to Athena<br>- Build dashboards with charts and KPIs<br>- Share the dashboard for team review | 02/12/2026 | 02/12/2026 | <https://000073.awsfcaj.com/> |
-| 5 | - Write Athena SQL to analyze dataset trends<br>- Learn cost tips such as partitioning and file formats<br>- Save query results for reporting | 03/12/2026 | 03/12/2026 | <https://000106.awsfcaj.com/> |
-| 6 | - Launch a SageMaker Studio notebook<br>- Train a simple model on a sample dataset<br>- Deploy it to a real-time endpoint and test predictions | 04/12/2026 | 04/12/2026 | <https://000200.awsfcaj.com/><br><https://www.youtube.com/@AWSStudyGroup> |
+| 2 | - Kiểm tra toàn bộ đường link website báo cáo cá nhân và nộp link Workshop lên FCAJ Portal trước hạn chót<br>- Cùng nhóm trưởng An rà soát nội dung file tóm tắt dự án `summary.md` và file sơ đồ kiến trúc draw.io `architecture.xml` trước khi trưởng nhóm nộp trên hệ thống FCAJ Submission | 30/11/2026 | 30/11/2026 | <https://hcm-rules.awsfcaj.com/instructions/fcaj-submission> |
+| 3 | - Rà soát lại toàn bộ 12 tiêu chí trong phần Tự đánh giá (Self-Evaluation), tự đánh giá khách quan, khiêm tốn theo đúng quy định<br>- Đảm bảo thể hiện rõ vai trò phụ trách kỹ thuật AI và thành quả đóng góp vào sản phẩm ImageGuard | 01/12/2026 | 01/12/2026 | <https://hcm-rules.awsfcaj.com/instructions/workshop> |
+| 4 | - Hoàn thiện phần Chia sẻ và đóng góp ý kiến (Feedback): ghi nhận sự hỗ trợ tận tình từ các mentor (anh Lữ Hoàn Thiện, anh Nguyễn Gia Hưng) và ban tổ chức AWS FCAJ<br>- Đóng góp ý kiến cải tiến về tài liệu hướng dẫn và môi trường thực hành cho các khóa sau | 02/12/2026 | 02/12/2026 | - |
+| 5 | - Theo dõi kết quả chấm và trạng thái duyệt bài từ ban tổ chức; sẵn sàng tinh chỉnh nếu có phản hồi từ mentor<br>- Kiểm tra CloudWatch Metrics đảm bảo hệ thống không phát sinh chi phí ngoài ý muốn | 03/12/2026 | 03/12/2026 | <https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html> |
+| 6 | - Lập danh mục và chuẩn bị sẵn quy trình dọn dẹp tài nguyên AWS theo đúng mục 5.7 (tắt CloudFront, xóa S3 buckets, xóa bảng DynamoDB, xóa Lambda và IAM roles) để thực hiện khi có thông báo chính thức kết thúc kỳ thực tập (14/12/2026) | 04/12/2026 | 04/12/2026 | <https://docs.aws.amazon.com/> |
 
-### Dự kiến kết quả đạt được Tuần 12 (kế hoạch):
+### Kết quả đạt được Tuần 12:
 
-* Enable GuardDuty and manage secrets
-* Configure data lake permissions with Lake Formation
-* Build QuickSight dashboards
-* Query data with Athena
-* Train and deploy a model on SageMaker
-* Submit the final internship report
+* Nộp bài Workshop đúng hạn 30/11/2026 theo đúng quy định của ban tổ chức First Cloud AI Journey.
+* Hoàn tất 100% hồ sơ báo cáo thực tập OJT cá nhân (Thông tin cá nhân, Worklog 12 tuần, Proposal, Blogs, Events, Workshop, Self-Evaluation, Feedback).
+* Hệ thống ImageGuard vận hành ổn định, sẵn sàng cho việc nghiệm thu và chấm điểm.
+* Nắm vững quy trình dọn dẹp tài nguyên trên đám mây để tránh phát sinh chi phí sau kỳ thực tập.
 
-### Các dịch vụ AWS dự kiến sử dụng:
+### Các dịch vụ AWS đã sử dụng:
 
-* Amazon GuardDuty
-* AWS Secrets Manager
-* AWS Lake Formation
-* Amazon QuickSight
-* Amazon Athena
-* Amazon SageMaker
+* AWS CloudWatch
+* AWS Cost Explorer
+* GitHub Pages
 
-### Kỹ năng dự kiến đạt được:
+### Kỹ năng đạt được:
 
-* Security monitoring and secrets management
-* Data lake governance
-* BI reporting and visualization
-* Serverless SQL querying
-* Machine learning basics on SageMaker
+* Hoàn thiện hồ sơ báo cáo kỹ thuật OJT theo chuẩn doanh nghiệp
+* Quản lý vòng đời tài nguyên đám mây (Cloud Resource Lifecycle Management)
+* Kỹ năng làm việc nhóm và phối hợp bàn giao dự án

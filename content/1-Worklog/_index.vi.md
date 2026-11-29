@@ -1,6 +1,6 @@
 ---
 title: "Nhật ký công việc"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
@@ -19,6 +19,6 @@ Trong suốt 3 tháng thực tập (14/09/2026 – 14/12/2026) tại Amazon Web 
 - **Tuần 7:** [Amazon FSx, S3 Data Lake, DynamoDB & Tối ưu chi phí](1.7-week7/)
 - **Tuần 8:** [Báo cáo chi phí (CUR), Glue, Athena & Kiến trúc Microservices](1.8-week8/)
 - **Tuần 9:** [SNS & SQS Messaging, Amazon Cognito Auth & Quy trình AI với Step Functions](1.9-week9/)
-- **Tuần 10:** [Kubernetes trên Amazon EKS, AWS Fargate & CI/CD (Kế hoạch)](1.10-week10/)
-- **Tuần 11:** [Hệ thống quản lý tài liệu Serverless, WebSockets & Elastic Beanstalk (Kế hoạch)](1.11-week11/)
-- **Tuần 12:** [Amazon GuardDuty, Secrets Manager, Lake Formation, QuickSight & SageMaker (Kế hoạch)](1.12-week12/)
+- **Tuần 10:** [Triển khai pipeline AI & Lambda xử lý ảnh ImageGuard](1.10-week10/)
+- **Tuần 11:** [Kiểm thử tự động hóa, phân tích False Positive & tài liệu Workshop](1.11-week11/)
+- **Tuần 12:** [Nộp bài Workshop FCAJ, hoàn thiện báo cáo OJT & tổng kết thực tập](1.12-week12/)

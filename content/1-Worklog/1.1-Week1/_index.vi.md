@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 1"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -8,29 +8,29 @@ pre: " <b> 1.1. </b> "
 
 ### Mục tiêu Tuần 1:
 
-* Set up AWS Free Tier account and claim the $200 credits
-* Verify student status via SheerID for 12 months of Skill Builder Premium
-* Learn billing, cost budgets and CloudWatch billing alerts
-* Understand IAM access control, policies and MFA
-* Build a custom VPC and start AWS Cloud Quest: GenAI Practitioner
+* Thiết lập tài khoản AWS Free Tier và nhận gói $200 credits thực hành
+* Xác thực tư cách sinh viên qua SheerID để nhận 12 tháng AWS Skill Builder Premium
+* Nắm bắt quy trình thanh toán, thiết lập AWS Budgets và cảnh báo chi phí bằng CloudWatch
+* Tìm hiểu cơ chế quản lý danh tính và quyền truy cập IAM, chính sách bảo mật và xác thực đa yếu tố (MFA)
+* Xây dựng mạng VPC tùy chỉnh và bắt đầu chuỗi bài thực hành AWS Cloud Quest: GenAI Practitioner
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --------- | ------------ | --------------- | ------------------- |
-| 2 | - Onboard with FCAJ mentors and read guidelines<br>- Register AWS Free Tier account<br>- Complete the 5 credit tasks for $200<br>- Read the Cost Optimization and credit guide<br>- Explore the Management Console | 14/09/2026 | 14/09/2026 | <https://000001.awsfcaj.com/> |
-| 3 | - Create cost budget and zero-spend budget<br>- Configure usage and RI budgets<br>- Set up CloudWatch billing alarms | 15/09/2026 | 15/09/2026 | <https://000007.awsfcaj.com/> |
-| 4 | - Verify student status via SheerID<br>- Complete Builder Center profile and earn badges<br>- Redeem 12-month Skill Builder Premium voucher | 16/09/2026 | 16/09/2026 | <https://builder.aws.com> |
-| 5 | - Learn IAM access control and least privilege<br>- Create admin group, users and roles with MFA<br>- Test cross-account role switching<br>- Review AWS Support Plans | 17/09/2026 | 17/09/2026 | <https://000002.awsfcaj.com/><br><https://000009.awsfcaj.com/> |
-| 6 | - Provision custom VPC with public/private subnets, IGW and NAT<br>- Configure security groups and network ACLs<br>- Cloud Quest GenAI labs 1-3<br>- Watch FCAJ YouTube lessons 01-25 | 18/09/2026 | 18/09/2026 | <https://000003.awsfcaj.com/><br><https://skillbuilder.aws><br><https://www.youtube.com/@AWSStudyGroup> |
+| 2 | - Tham gia buổi onboarding cùng các mentor FCAJ và nghiên cứu quy định chương trình<br>- Đăng ký tài khoản AWS Free Tier cá nhân<br>- Hoàn thành 5 nhiệm vụ ban đầu để nhận $200 credits<br>- Đọc tài liệu tối ưu hóa chi phí và hướng dẫn sử dụng credits hiệu quả<br>- Khám phá giao diện quản trị AWS Management Console | 14/09/2026 | 14/09/2026 | <https://000001.awsfcaj.com/> |
+| 3 | - Thiết lập ngân sách chi phí (Cost budget) và cảnh báo chi tiêu bằng 0 (Zero-spend budget)<br>- Cấu hình ngân sách theo dõi mức sử dụng và Reserved Instances<br>- Thiết lập cảnh báo chi phí tự động qua CloudWatch Alarms | 15/09/2026 | 15/09/2026 | <https://000007.awsfcaj.com/> |
+| 4 | - Xác thực trạng thái sinh viên FPT qua cổng SheerID<br>- Hoàn thiện hồ sơ AWS Builder Center và mở khóa các huy hiệu học tập ban đầu<br>- Kích hoạt mã voucher nhận 12 tháng gói tài nguyên học tập Skill Builder Premium | 16/09/2026 | 16/09/2026 | <https://builder.aws.com> |
+| 5 | - Nghiên cứu cơ chế kiểm soát truy cập IAM và nguyên tắc đặc quyền tối thiểu (Least Privilege)<br>- Tạo nhóm quản trị (Admin group), người dùng (IAM Users) và quyền (IAM Roles) có bật MFA<br>- Thử nghiệm tính năng chuyển đổi Role chéo tài khoản (cross-account role switching)<br>- Rà soát các gói dịch vụ hỗ trợ AWS Support Plans | 17/09/2026 | 17/09/2026 | <https://000002.awsfcaj.com/><br><https://000009.awsfcaj.com/> |
+| 6 | - Khởi tạo mạng VPC tùy chỉnh với Public/Private Subnets, Internet Gateway và NAT Gateway<br>- Cấu hình Security Groups và Network ACLs kiểm soát luồng lưu lượng<br>- Hoàn thành bài thực hành Cloud Quest GenAI labs 1–3<br>- Theo dõi chuỗi bài giảng FCAJ trên YouTube (bài 01–25) | 18/09/2026 | 18/09/2026 | <https://000003.awsfcaj.com/><br><https://skillbuilder.aws><br><https://www.youtube.com/@AWSStudyGroup> |
 
 ### Kết quả đạt được Tuần 1:
 
-* Created Free Tier account and claimed $200 credits
-* Unlocked 12 months of Skill Builder Premium via SheerID
-* Set up AWS Budgets and CloudWatch billing alerts
-* Configured IAM users, groups, roles and MFA
-* Deployed a custom VPC and started Cloud Quest GenAI labs
+* Khởi tạo thành công tài khoản Free Tier và nhận đủ $200 credits thực hành
+* Mở khóa thành công 12 tháng Skill Builder Premium thông qua xác thực SheerID
+* Thiết lập hoàn chỉnh AWS Budgets và các cảnh báo chi phí tự động trên CloudWatch
+* Cấu hình quản lý danh tính IAM: User, Group, Role và kích hoạt bảo mật MFA
+* Triển khai mạng VPC tùy chỉnh hoàn chỉnh và bắt đầu các bài thực hành Cloud Quest GenAI
 
 ### Các dịch vụ AWS đã sử dụng:
 
@@ -44,7 +44,7 @@ pre: " <b> 1.1. </b> "
 
 ### Kỹ năng đạt được:
 
-* Cost monitoring and budget governance
-* IAM least-privilege security
-* Custom VPC network design
-* Exploring foundation models in Bedrock
+* Giám sát chi phí và quản trị ngân sách đám mây
+* Bảo mật danh tính IAM theo nguyên tắc đặc quyền tối thiểu
+* Thiết kế kiến trúc mạng ảo VPC tùy chỉnh
+* Làm quen và trải nghiệm các mô hình nền tảng trong Amazon Bedrock

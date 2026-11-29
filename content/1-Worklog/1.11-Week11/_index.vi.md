@@ -1,53 +1,48 @@
 ---
 title: "Worklog Tuần 11"
-date: 2024-01-01
+date: 2026-09-14
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-{{% notice info %}}
-**Tuần kế hoạch** — Các công việc và kết quả trong Tuần 11 là kế hoạch dự kiến.
-{{% /notice %}}
-
 ### Mục tiêu Tuần 11:
 
-* Build a serverless document management system with S3 presigned URLs
-* Develop real-time chat with API Gateway WebSocket APIs
-* Deploy web apps with Elastic Beanstalk
-* Host WordPress on EC2 with RDS MySQL
-* Deploy containers with Lightsail or ECS
+* Thiết kế bộ ảnh thử nghiệm và xây dựng kịch bản kiểm thử tự động hóa (hàng loạt và kịch bản lỗi).
+* Đánh giá độ chính xác của Rekognition, phân tích hiện tượng nhận diện sai (False Positive).
+* Kiểm thử bảo mật (Least Privilege) và kiểm tra cơ chế phục hồi qua Dead-Letter Queue (DLQ).
+* Hỗ trợ hoàn thiện giao diện web (Dark mode) và cùng nhóm quay video demo quy trình kiểm duyệt.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --------- | ------------ | --------------- | ------------------- |
-| 2 | - Design the serverless document system<br>- Upload documents with presigned URLs<br>- Trigger Lambda to save metadata to DynamoDB | 23/11/2026 | 23/11/2026 | <https://000133.awsfcaj.com/> |
-| 3 | - Build a WebSocket API in API Gateway<br>- Handle connect and message events in Lambda<br>- Store connection IDs in DynamoDB to broadcast messages | 24/11/2026 | 24/11/2026 | <https://000066.awsfcaj.com/><br><https://000117.awsfcaj.com/> |
-| 4 | - Deploy a Node.js app with Elastic Beanstalk<br>- Configure health monitoring and Auto Scaling<br>- Roll out updates with zero downtime | 25/11/2026 | 25/11/2026 | <https://000112.awsfcaj.com/><br><https://000113.awsfcaj.com/> |
-| 5 | - Install WordPress with Apache and PHP on EC2<br>- Connect it to an RDS MySQL instance<br>- Test publishing and database connectivity | 26/11/2026 | 26/11/2026 | <https://000091.awsfcaj.com/> |
-| 6 | - Deploy a container app on Lightsail or ECS<br>- Configure a custom domain and SSL certificate<br>- Watch FCAJ YouTube lessons 261-280 | 27/11/2026 | 27/11/2026 | <https://000046.awsfcaj.com/><br><https://www.youtube.com/@AWSStudyGroup> |
+| 2 | - Chuẩn bị bộ ảnh mẫu 12 ảnh thực tế (ảnh đồ uống, phương tiện, động vật, ảnh vi phạm nội dung bạo lực/vũ khí, ảnh đồ chơi)<br>- Ghi chú nhãn mong đợi (ground truth) để đánh giá độ chính xác của Rekognition | 23/11/2026 | 23/11/2026 | <https://docs.aws.amazon.com/rekognition/latest/dg/moderation.html> |
+| 3 | - Lập trình bash script `batch_test.sh` tự động upload hàng loạt ảnh qua S3 presigned URL<br>- Đo đạc thời gian xử lý trung bình từ lúc upload đến khi DynamoDB cập nhật trạng thái (~2-3s) | 24/11/2026 | 24/11/2026 | <https://aws.amazon.com/cli/> |
+| 4 | - Phát hiện và phân tích ca nhận diện sai (False Positive): ảnh súng đồ chơi bằng gỗ bị Rekognition nhận là *Violence/Weapons* với độ tin cậy ~97%<br>- Đề xuất giải pháp khắc phục: điều chỉnh ngưỡng confidence theo danh mục hoặc bổ sung luồng quản trị viên duyệt lại | 25/11/2026 | 25/11/2026 | <https://docs.aws.amazon.com/rekognition/latest/dg/labels-detect-labels-image.html> |
+| 5 | - Viết script `error_test.sh` kiểm thử 5 ca lỗi biên (E1–E5): file sai định dạng, thiếu token xác thực, burst request<br>- Cố ý sửa sai biến môi trường `TABLE_NAME` của Lambda để kiểm chứng lỗi AccessDenied và message được bảo toàn trong DLQ sau 2 lần retry | 26/11/2026 | 26/11/2026 | <https://docs.aws.amazon.com/lambda/latest/dg/invocation-async.html> |
+| 6 | - Hỗ trợ nhóm trưởng An kiểm thử giao diện web mới (giao diện Dark theme, bộ lọc tìm kiếm theo nhãn, thông báo trạng thái realtime)<br>- Chụp ảnh màn hình minh chứng các ca kiểm thử cho mục 5.5 | 27/11/2026 | 27/11/2026 | <https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Invalidation.html> |
+| 7 | - Tham gia quay video demo 2 phút minh họa quy trình từ đăng ký, upload ảnh hợp lệ, chặn ảnh bạo lực và nhận email cảnh báo<br>- Hoàn thiện phần giải thích kỹ thuật và kiểm thử bảo mật trong mục 5.5 của tài liệu Workshop | 28/11/2026 | 28/11/2026 | <https://docs.aws.amazon.com/wellarchitected/> |
 
-### Dự kiến kết quả đạt được Tuần 11 (kế hoạch):
+### Kết quả đạt được Tuần 11:
 
-* Build a serverless document system with presigned URLs
-* Create a real-time WebSocket chat app
-* Deploy an app with Elastic Beanstalk
-* Host WordPress on EC2 with RDS
-* Deploy a container app on Lightsail or ECS
+* Hệ thống vượt qua toàn bộ các bài kiểm thử chức năng, tải hàng loạt và kiểm thử các ca lỗi biên.
+* Tài liệu hóa chi tiết nguyên nhân và phương án xử lý hiện tượng nhận diện sai (False Positive) với súng đồ chơi.
+* Xác nhận cơ chế Least Privilege và Dead-Letter Queue hoạt động chuẩn xác: message lỗi được lưu an toàn trong SQS DLQ với mã lỗi `RetriesExhausted`.
+* Hoàn thành video demo 2 phút và bộ ảnh chụp màn hình kiểm thử thực tế đưa lên website báo cáo.
 
-### Các dịch vụ AWS dự kiến sử dụng:
+### Các dịch vụ AWS đã sử dụng:
 
-* Amazon S3 and AWS Lambda
-* API Gateway (WebSocket)
+* Amazon Rekognition
+* AWS Lambda
 * Amazon DynamoDB
-* AWS Elastic Beanstalk
-* Amazon EC2 and RDS
-* Amazon Lightsail
+* Amazon SQS (Dead-Letter Queue)
+* Amazon S3
+* Amazon CloudWatch
 
-### Kỹ năng dự kiến đạt được:
+### Kỹ năng đạt được:
 
-* Secure file upload with presigned URLs
-* Real-time messaging with WebSockets
-* PaaS deployment with Elastic Beanstalk
-* Web hosting with database integration
+* Kiểm thử phần mềm tự động hóa với Shell script
+* Đánh giá độ tin cậy và phân tích biên của mô hình Computer Vision
+* Kiểm chứng cơ chế bảo mật phân quyền đặc quyền tối thiểu (Least Privilege verification)
+* Phân tích và xử lý lỗi hệ thống phân tán không đồng bộ
